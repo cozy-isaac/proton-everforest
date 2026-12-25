@@ -1,5 +1,14 @@
 # Everforest for Proton
 
+> [!IMPORTANT]
+> **This style has moved to [everforest-userstyles](https://github.com/cozy-isaac/everforest-userstyles).**
+>
+> **Already using it?** Stylus will switch you to the new version the next time it checks for updates. Your theme choice will reset, so pick it again in the style's settings.
+>
+> **Edited the code?** Stylus won't update a style you've edited. Install the new one and remove the old one.
+>
+> **New here?** [Install it from the new repo](https://github.com/cozy-isaac/everforest-userstyles/raw/main/styles/proton/everforest.user.less).
+
 Everforest colors for [Proton Mail](https://github.com/ProtonMail), Proton Drive, Proton Calendar.
 
 ![ProtonMail with Everforest colors](assets/screenshot.png)
